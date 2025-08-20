@@ -1,0 +1,11 @@
+{
+    "display_name": "Gemini API密钥轮询",
+    "loading_order": 10,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "小水",
+    "version": "1.0.0",
+    "auto_update": false
+  }

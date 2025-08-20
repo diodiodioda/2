@@ -1,0 +1,96 @@
+.gemini-key-rotation-settings {
+    margin: 10px;
+    padding: 10px;
+}
+
+.gemini-key-rotation-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.gemini-key-list {
+    border: 1px solid var(--border-color, #444);
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 10px;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.gemini-key-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 5px;
+    padding: 5px;
+    border-radius: 5px;
+    background-color: var(--background-color, #333);
+}
+
+.gemini-key-current {
+    background-color: var(--accent-color, #6b68ff);
+    color: var(--text-color, #fff);
+}
+
+.gemini-key-text {
+    word-break: break-all;
+    flex: 1;
+}
+
+.gemini-key-controls {
+    display: flex;
+    gap: 5px;
+    margin-left: 10px;
+}
+
+.gemini-key-input {
+    width: 100%;
+    margin-bottom: 10px;
+    resize: vertical;
+    padding: 5px;
+}
+
+#gemini_key_add_btn {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+#gemini_key_test_btn {
+    width: 100%;
+    margin-bottom: 10px;
+    background-color: var(--accent-color-2, #ff6b6b);
+    color: white;
+}
+
+.gemini-key-status {
+    font-style: italic;
+    margin-top: 10px;
+    color: var(--text-color-secondary, #aaa);
+}
+
+/* 确保toastr通知足够明显 */
+.toast-info {
+    background-color: #006ab3 !important;
+    opacity: 1 !important;
+}
+
+.toast-success {
+    background-color: #51a351 !important;
+    opacity: 1 !important;
+}
+
+.toast-warning {
+    background-color: #f89406 !important;
+    opacity: 1 !important;
+}
+
+.toast-error {
+    background-color: #bd362f !important;
+    opacity: 1 !important;
+}
+
+.toast-top-center {
+    top: 50px;
+}
